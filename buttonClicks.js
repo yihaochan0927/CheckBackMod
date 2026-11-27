@@ -1,18 +1,18 @@
 const XPButtons = [ //The stats of every single xp button
   { name: "Test", xp: 0, cooldown: 0, cooldownID: 0, unlock: 0 },
-  { name: "XPbutton1", xp: 1, cooldown: 60, cooldownID: 0, unlock: 0 },
-  { name: "XPbutton2", xp: 2, cooldown: 120, cooldownID: 1, unlock: 1 },
-  { name: "XPbutton3", xp: 3, cooldown: 300, cooldownID: 2, unlock: 2 },
-  { name: "XPbutton4", xp: 5, cooldown: 600, cooldownID: 3, unlock: 3 },
-  { name: "XPbutton5", xp: 10, cooldown: 1800, cooldownID: 4, unlock: 4 },
-  { name: "XPbutton6", xp: 20, cooldown: 3600, cooldownID: 5, unlock: 5 },
-  { name: "XPbutton7", xp: 50, cooldown: 10800, cooldownID: 11, unlock: 8 },
-  { name: "XPbutton8", xp: 100, cooldown: 21600, cooldownID: 14, unlock: 10 },
-  { name: "XPbutton9", xp: 150, cooldown: 43200, cooldownID: 16, unlock: 12 },
-  { name: "XPbutton10", xp: 250, cooldown: 86400, cooldownID: 17, unlock: 15 },
-  { name: "XPbutton11", xp: 500, cooldown: 259200, cooldownID: 39, unlock: 17 },
-  { name: "XPbutton12", xp: 1000, cooldown: 604800, cooldownID: 40, unlock: 18 }, //7d
-  { name: "XPbutton13", xp: 10000, cooldown: 2592000, cooldownID: 60, unlock: 39 }, //30d, make for 60d and 120d, these with the max /60 will be ~2 days max
+  { name: "XPbutton1", xp: 1, cooldown: 5, cooldownID: 0, unlock: 0 },
+  { name: "XPbutton2", xp: 2, cooldown: 10, cooldownID: 1, unlock: 1 },
+  { name: "XPbutton3", xp: 3, cooldown: 15, cooldownID: 2, unlock: 2 },
+  { name: "XPbutton4", xp: 5, cooldown: 20, cooldownID: 3, unlock: 3 },
+  { name: "XPbutton5", xp: 10, cooldown: 30, cooldownID: 4, unlock: 4 },
+  { name: "XPbutton6", xp: 20, cooldown: 40, cooldownID: 5, unlock: 5 },
+  { name: "XPbutton7", xp: 50, cooldown: 50, cooldownID: 11, unlock: 8 },
+  { name: "XPbutton8", xp: 100, cooldown: 60, cooldownID: 14, unlock: 10 },
+  { name: "XPbutton9", xp: 150, cooldown: 120, cooldownID: 16, unlock: 12 },
+  { name: "XPbutton10", xp: 250, cooldown: 180, cooldownID: 17, unlock: 15 },
+  { name: "XPbutton11", xp: 500, cooldown: 240, cooldownID: 39, unlock: 17 },
+  { name: "XPbutton12", xp: 1000, cooldown: 300, cooldownID: 40, unlock: 18 }, //7d
+  { name: "XPbutton13", xp: 10000, cooldown: 600, cooldownID: 60, unlock: 39 }, //30d, make for 60d and 120d, these with the max /60 will be ~2 days max
 ]
 
 //The code for any of the xp buttons
@@ -46,13 +46,13 @@ function autoXPButtons() {
 setInterval(autoXPButtons, 50)
 
 const XPBoostButtons = [ //Stats of the xpboost buttons
-  { name: "Test", xpboost: 0, cooldown: 60, cooldownID: 0, unlock: 0 },
-  { name: "XPBbutton1", xpboost: 0.01, cooldown: 3600, cooldownID: 12, unlock: 13 },
-  { name: "XPBbutton2", xpboost: 0.02, cooldown: 7200, cooldownID: 15, unlock: 15 },
-  { name: "XPBbutton3", xpboost: 0.03, cooldown: 21600, cooldownID: 19, unlock: 16 },
-  { name: "XPBbutton4", xpboost: 0.05, cooldown: 43200, cooldownID: 41, unlock: 18 },
-  { name: "XPBbutton5", xpboost: 0.1, cooldown: 86400, cooldownID: 42, unlock: 20 },
-  { name: "XPBbutton6", xpboost: 10, cooldown: 604800, cooldownID: 59, unlock: 38 },
+  { name: "Test", xpboost: 0, cooldown: 5, cooldownID: 0, unlock: 0 },
+  { name: "XPBbutton1", xpboost: 0.01, cooldown: 30, cooldownID: 12, unlock: 13 },
+  { name: "XPBbutton2", xpboost: 0.02, cooldown: 60, cooldownID: 15, unlock: 15 },
+  { name: "XPBbutton3", xpboost: 0.03, cooldown: 90, cooldownID: 19, unlock: 16 },
+  { name: "XPBbutton4", xpboost: 0.05, cooldown: 120, cooldownID: 41, unlock: 18 },
+  { name: "XPBbutton5", xpboost: 0.1, cooldown: 150, cooldownID: 42, unlock: 20 },
+  { name: "XPBbutton6", xpboost: 10, cooldown: 300, cooldownID: 59, unlock: 38 },
 ]
 
 function click2Button(x) { //Will work for any of them individually
