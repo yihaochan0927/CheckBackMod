@@ -11,8 +11,8 @@ const XPButtons = [ //The stats of every single xp button
   { name: "XPbutton9", xp: 150, cooldown: 120, cooldownID: 16, unlock: 12 },
   { name: "XPbutton10", xp: 250, cooldown: 180, cooldownID: 17, unlock: 15 },
   { name: "XPbutton11", xp: 500, cooldown: 240, cooldownID: 39, unlock: 17 },
-  { name: "XPbutton12", xp: 1000, cooldown: 300, cooldownID: 40, unlock: 18 }, //7d
-  { name: "XPbutton13", xp: 10000, cooldown: 600, cooldownID: 60, unlock: 39 }, //30d, make for 60d and 120d, these with the max /60 will be ~2 days max
+  { name: "XPbutton12", xp: 1000, cooldown: 300, cooldownID: 40, unlock: 18 },
+  { name: "XPbutton13", xp: 10000, cooldown: 600, cooldownID: 60, unlock: 39 },
 ]
 
 //The code for any of the xp buttons
@@ -76,14 +76,14 @@ function autoXPBButtons() {
 setInterval(autoXPBButtons, 50)
 
 const StatButtons = [
-  { name: "Test", stats: 0, cooldown: 60, cooldownID: 0, unlock: 0 },
-  { name: "StatButton1", stats: 5, cooldown: 3600, cooldownID: 20, unlock: 21 },
-  { name: "StatButton2", stats: 20, cooldown: 21600, cooldownID: 25, unlock: 24 },
-  { name: "StatButton3", stats: 50, cooldown: 43200, cooldownID: 37, unlock: 26 },
-  { name: "StatButton4", stats: 120, cooldown: 86400, cooldownID: 38, unlock: 27 },
-  { name: "StatButton5", stats: 600, cooldown: 604800, cooldownID: 45, unlock: 30 },
-  { name: "StatButton6", stats: 1200, cooldown: 1209600, cooldownID: 46, unlock: 31 },
-  { name: "StatButton7", stats: 12000, cooldown: 2419200, cooldownID: 58, unlock: 37 },
+  { name: "Test", stats: 0, cooldown: 1, cooldownID: 0, unlock: 0 },
+  { name: "StatButton1", stats: 5, cooldown: 10, cooldownID: 20, unlock: 21 },
+  { name: "StatButton2", stats: 20, cooldown: 30, cooldownID: 25, unlock: 24 },
+  { name: "StatButton3", stats: 50, cooldown: 60, cooldownID: 37, unlock: 26 },
+  { name: "StatButton4", stats: 120, cooldown: 120, cooldownID: 38, unlock: 27 },
+  { name: "StatButton5", stats: 600, cooldown: 240, cooldownID: 45, unlock: 30 },
+  { name: "StatButton6", stats: 1200, cooldown: 300, cooldownID: 46, unlock: 31 },
+  { name: "StatButton7", stats: 12000, cooldown: 600, cooldownID: 58, unlock: 37 },
 ]
 
 function click3Button(x) {
